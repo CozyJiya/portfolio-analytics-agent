@@ -1,0 +1,17 @@
+# Core
+google-genai>=1.0.0      # Gemini SDK (function calling)
+python-dotenv>=1.0.0
+pandas>=2.0.0            # independent reference implementation in the evaluator
+
+# Interfaces (optional)
+streamlit>=1.28.0        # chat UI:   streamlit run app_streamlit.py
+altair>=5.0.0            # exposure chart in the UI (installed with streamlit)
+fastapi>=0.104.0         # REST API:  uvicorn api:app
+uvicorn>=0.24.0
+pydantic>=2.5.0
+
+# Tests
+pytest>=7.4.0
+httpx>=0.25.0            # FastAPI TestClient
+
+# Built-in modules used: sqlite3, csv, difflib, re, json, threading, logging
